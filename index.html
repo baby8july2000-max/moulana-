@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting to WhatsApp...</title>
+</head>
+<body>
+
+    <p style="text-align: center; font-family: sans-serif; margin-top: 50px;">
+        Please wait, redirecting to WhatsApp...
+    </p>
+
+    <script type="text/javascript">
+        // Aapka number aur official API link
+        var whatsappNumber = "918306752231";
+        var message = "Hello! I am interested in your service."; // Aap ise badal sakte hain
+        
+        var finalURL = "https://api.whatsapp.com/send?phone=" + whatsappNumber + "&text=" + encodeURIComponent(message);
+
+        // Page load hote hi turant redirect karne ke liye
+        window.location.href = finalURL;
+    </script>
+
+</body>
+</html>
